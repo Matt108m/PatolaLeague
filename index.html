@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Trybunał PatolaLeague</title>
+<meta name="claude:search" content="A humorous Polish fantasy football league page styled as a court. It has a wanted poster, a fraud watch, gameweek 15 charges, a delusion index and the points gap to the leader. Also a mock FPL tribunal.">
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Public+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#dfe7df;--card:#fbfcf8;--ink:#17241d;--soft:#51625a;--red:#b3202a}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#121a16;--card:#1c2721;--ink:#eef3ec;--soft:#a9bab1;--red:#ff7a7f}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#121a16;--card:#1c2721;--ink:#eef3ec;--soft:#a9bab1;--red:#ff7a7f}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Public Sans",system-ui,sans-serif}
+main{max-width:36rem;margin:auto;padding:24px 16px 40px}
+h1,h2,h3,.stamp{font-family:"Alfa Slab One",Georgia,serif;font-weight:400;line-height:1.1;margin:0}
+h1{font-size:2.5rem}h2{font-size:1.5rem;margin:36px 0 12px}h3{font-size:1.2rem}
+p{margin:8px 0 0}small{color:var(--soft);display:block;font-size:.85rem}
+article{background:var(--card);border-left:6px solid var(--ink);padding:16px;margin-bottom:12px}
+.stamp{display:inline-block;color:var(--red);border:3px double var(--red);padding:4px 10px;margin-top:12px;transform:rotate(-3deg)}
+ol{list-style:none;padding:0;margin:0}
+li{padding:8px 0}
+li div{display:flex;justify-content:space-between;gap:8px}
+i{display:block;height:8px;background:var(--red);margin-top:4px;min-width:4px}
+.wanted{text-align:center;border:6px double var(--red);padding:20px 16px;background:var(--card);margin-top:24px}
+.wanted h2{margin:0;font-size:2.5rem;color:var(--red)}
+button{font:700 1rem "Public Sans",system-ui,sans-serif;background:var(--ink);color:var(--bg);border:0;padding:12px 16px;cursor:pointer}
+button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.out{font-weight:700;font-size:1.15rem;min-height:3.5em}
+h1{font-size:clamp(1.7rem,8.5vw,2.5rem)}
+.wanted h2{font-size:clamp(1.7rem,9vw,2.5rem)}
+body{overflow-wrap:break-word}
+button{min-height:48px;touch-action:manipulation}
+</style>
+</head>
+<body>
+<main>
+<h1>Trybunał PatolaLeague</h1>
+<small>Kolejka 15, stan na poniedziałek 14 grudnia, 20:44. Punkty mogą się jeszcze zmienić.</small>
+<section class="wanted"><h2>Poszukiwany</h2>
+<h3>Blazej Olejnik, Armaty ProXa</h3>
+<p>Za okupowanie ostatniego miejsca z 822 punktami. Uzbrojony w Gibbsa-White’a z opaską (całe 4 punkty). Niegroźny dla nikogo.</p>
+<p><b>Nagroda: jeden darmowy transfer i współczucie.</b></p></section>
+<h2>Uwaga, ściemniacze!</h2>
+<article><h3>Sztuczne biodra FC</h3><small>Huber Olejnik, 28 pkt, spadek na 4. miejsce</small>
+<p>Ławka zdobyła 30 punktów, a pierwsza jedenastka 28. Trafford i Groß oglądali ten dramat z boku. Biodra sztuczne, ale ból prawdziwy.</p>
+<div class="stamp">Sabotaż własnej drużyny</div></article>
+<article><h3>Patałachy United</h3><small>Tomasz Lyson, 29 pkt</small>
+<p>Van Ewijk przyniósł minus 2. Obrońca tak hojny, że jeszcze dopłacił do interesu.</p>
+<div class="stamp">Nazwa zobowiązuje</div></article>
+<h2>Akta pozostałych podejrzanych</h2>
+<article><h3>GossiPowo</h3><small>Dawid Mirocha, 55 pkt</small>
+<p>Dał opaskę bramkarzowi. Verbruggen odwdzięczył się 4 punktami, a N.Jackson z 20 punktami patrzył i płakał. Strata: 18 punktów.</p>
+<div class="stamp">Zbrodnia kapitańska</div></article>
+<article><h3>Not Too Xabi</h3><small>Matt Suwalski, 81 pkt</small>
+<p>Najlepszy wynik kolejki, z czego 40 od kapitana Jacksona. Jeden dobry strzał i będzie nie do zniesienia do maja.</p>
+<div class="stamp">Podejrzany o fuksa</div></article>
+<article><h3>CtrlAltDeLigt</h3><small>Michael Ratulowski, 75 pkt</small>
+<p>Lider. Miał Jacksona, ale opaskę dał Haalandowi. Wciśnij Ctrl+Z, póki jeszcze możesz.</p>
+<div class="stamp">Ogląda się za siebie</div></article>
+<h2>Indeks urojeń</h2>
+<small>Jak bardzo nazwa rozmija się z wynikiem. Opinia biegłego, zupełnie nienaukowa.</small>
+<ol id="u"></ol>
+<h2>Przepaść do chwały</h2>
+<ol id="t"></ol>
+<h2>Ławka hańby</h2>
+<small>Punkty, które zmarnowały się na ławce.</small>
+<ol id="b"></ol>
+<h2>Generator wymówek</h2>
+<button id="eb">Mam słaby wynik, ratuj</button>
+<p class="out" id="e" aria-live="polite"></p>
+<h2>Koło kar</h2>
+<small>Dla ostatniego w kolejce. Wyrok jest ostateczny (chyba że zakręcisz jeszcze raz).</small>
+<button id="kb">Zakręć kołem</button>
+<p class="out" id="k" aria-live="polite"></p>
+<h2>Horoskop na kolejkę 16</h2>
+<article><p><b>CtrlAltDeLigt:</b> Gwiazdy radzą nie patrzeć za siebie. Ktoś tam biegnie.</p>
+<p><b>Not Too Xabi:</b> Uwierzysz, że jesteś geniuszem. To minie w sobotę.</p>
+<p><b>GossiPowo:</b> Unikaj bramkarzy z opaską.</p>
+<p><b>Sztuczne biodra FC:</b> Sprawdź ławę. Potem sprawdź jeszcze raz.</p>
+<p><b>Patałachy United:</b> Mars w obronie, minus w punktach.</p>
+<p><b>Armaty ProXa:</b> Niżej już się nie da. To dobra wiadomość.</p></article>
+<h2>Wezwij VAR</h2>
+<button id="vb">Sprawdź moją kolejkę</button>
+<p class="out" id="v" aria-live="polite"></p>
+<h2>Klaun kolejki</h2>
+<small>Klikaj, ile się należy. Licznik działa tylko na twoim ekranie, więc wyślij zrzut na grupę.</small>
+<p id="c"></p>
+</main>
+<script>
+const li=(n,v,w,s)=>`<li><div><b>${n}</b><b>${v}</b></div><i style="width:${w}%"></i><small>${s}</small></li>`;
+document.getElementById("u").innerHTML=[["Armaty ProXa",97,"Armaty bez prochu"],["Sztuczne biodra FC",35,"Uczciwa nazwa: nic tu nie biega"],["Patałachy United",2,"Pełna zgodność z opisem"]].map(([n,p,s])=>li(n,p+"%",p,s)).join("");
+document.getElementById("t").innerHTML=[["CtrlAltDeLigt",964,"Puszy się"],["Not Too Xabi",918,"46 straty, już dyszy mu w kark"],["GossiPowo",877,"87 straty"],["Sztuczne biodra FC",853,"111 straty, biodra skrzypią"],["Patałachy United",836,"128 straty"],["Armaty ProXa",822,"142 straty. Wysłać ekipę ratunkową"]].map(([n,p,s])=>li(n,p,(p-800)/1.64,s)).join("");
+document.getElementById("b").innerHTML=[["Sztuczne biodra FC",30,"Rekord świata w siedzeniu"],["Armaty ProXa",14,"Rogers grzał ławę z 10 punktami"],["CtrlAltDeLigt",10,"Lider też marnuje"],["Patałachy United",4,"Nawet ławka nie pomogła"],["Not Too Xabi",3,"Podejrzanie rozsądnie"],["GossiPowo",2,"Ławka równie słaba jak opaska"]].map(([n,p,s])=>li(n,p,p*3.3,s)).join("");
+function losuj(btn,out,lista){let last;document.getElementById(btn).onclick=()=>{let t;do{t=lista[Math.floor(Math.random()*lista.length)]}while(t===last);last=t;document.getElementById(out).textContent=t}}
+losuj("eb","e",["Aplikacja nie zapisała mi składu.","Kapitana wybierał mój kot.","Gram długofalowo. Bardzo długofalowo.","To VAR. Zawsze VAR.","Myślałem, że to kolejka próbna.","Celowo usypiam waszą czujność."]);
+losuj("kb","k",["Stawiasz wszystkim kolejkę.","Tydzień z nazwą drużyny wybraną przez lidera.","Publiczne przeprosiny dla swojego kapitana.","Głosówka na grupie: „Nie znam się na piłce”.","Robisz herbatę na następnym spotkaniu.","Zdjęcie profilowe w szaliku lidera przez 3 dni."]);
+losuj("vb","v",["Po analizie: nadal słabo.","Spalony. Cały skład.","Decyzja podtrzymana: to nie pech, to ty.","Sędzia śmiał się za długo, żeby wydać werdykt.","Sprawdzono. Kot wybrałby lepiej."]);
+["Huber","Tomasz","Blazej","Dawid","Matt","Michael"].forEach(n=>{let x=0;const b=document.createElement("button");b.style.margin="0 8px 8px 0";b.textContent="🤡 "+n+": 0";b.onclick=()=>{b.textContent="🤡 "+n+": "+(++x)};document.getElementById("c").append(b)});
+</script>
+<noscript>Włącz JavaScript, żeby zobaczyć tabele.</noscript>
+</body>
+</html>
